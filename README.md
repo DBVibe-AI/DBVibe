@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="assets/logo.png" alt="DBVibe logo" width="96" />
+</p>
 <h1 align="center"><a href="https://dbvibe.app">DBVibe</a></h1>
 
 <p align="center">
