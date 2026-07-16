@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.png" alt="DBVibe logo" width="96" />
+  <img src="assets/images/logo.png" alt="DBVibe logo" width="96" />
 </p>
 <h1 align="center"><a href="https://dbvibe.app">DBVibe</a></h1>
 
@@ -34,6 +34,9 @@ DBVibe is developed from PromptQuery, so it keeps the same MCP-native foundation
 With DBVibe, you can work directly in the desktop app, ask DBVibe Agent for help in AI Chat, or publish approved database context through a local MCP server for external AI tools such as Claude Desktop, Cursor, Codex, and other MCP-compatible agents. Permission prompts keep database access explicit before AI queries run.
 
 DBVibe is designed for developers, database administrators, data analysts, sales and marketing teams, QA engineers, DevOps engineers, and teams that need a modern workflow for exploring, querying, analyzing, and managing databases.
+<p align="center">
+  <img src="assets/images/main-en.png" alt="DBVibe" width="900" />
+</p>
 
 ## Why DBVibe?
 
